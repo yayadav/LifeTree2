@@ -1,0 +1,6 @@
+taxonID	parentID	scientificName	taxonRank	description
+1		Life	root	All life
+2	1	Animalia	kingdom	Animals
+3	2	Chordata	phylum	Vertebrates and relatives
+4	3	Mammalia	class	Mammals
+5	1	Plantae	kingdom	Plants
